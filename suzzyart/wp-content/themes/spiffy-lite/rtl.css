@@ -1,0 +1,169 @@
+/*
+Theme Name: Spiffy
+
+Adding support for language written in a Right To Left (RTL) direction is easy -
+it's just a matter of overwriting all the horizontal positioning attributes
+of your CSS stylesheet in a separate stylesheet file named rtl.css.
+
+http://codex.wordpress.org/Right_to_Left_Language_Support
+
+*/
+
+body {
+	direction: rtl;
+	unicode-bidi: embed;
+}
+.menu-items .menu-row .menu-col .menu-item-content{
+	margin-right: 15%;
+}
+.text-right{
+	text-align: left!important;
+}
+.text-left{
+	text-align: right!important;
+}
+.pull-right{
+	float: left!important;
+}
+.pull-left{
+	float: right!important;
+}
+.spiffy-header-v2 .spiffy-menu-holder ul li::before{
+	right: 0;
+}
+.contact-form label{
+	display: block;
+}
+.spf-widget-area .spf-widget ol,
+.spf-widget-area .spf-widget ul{
+	padding-right: 20px;
+	padding-left: 10px;
+}
+.spf-widget-area .spf-widget ol li::before,
+.spf-widget-area .spf-widget ul li::before{
+	right: 0;
+	left: auto;
+	-webkit-transform: translateX(200%);
+    -moz-transform: translateX(200%);
+    -o-transform: translateX(200%);
+    -ms-transform: translateX(200%);
+    transform: translateX(200%);
+}
+.spf-widget-area .spf-widget ol li::after,
+.spf-widget-area .spf-widget ul li::after{
+	right: 0;
+	left: auto;
+	-webkit-transform: translateX(200%);
+    -moz-transform: translateX(200%);
+    -o-transform: translateX(200%);
+    -ms-transform: translateX(200%);
+    transform: translateX(200%);
+	margin-right: 1px;
+}
+.spiffy-header-v2 .spiffy-menu-holder ul li .sub-menu{
+	right: 0;
+	left: auto;
+	text-align: right;
+}
+.spf-featured-page-container .slick-arrow::after{
+	content: "\2039";
+}
+.spf-featured-page-container .slick-arrow.slick-prev::after{
+	content: "\203A";
+}
+.spiffy-content .spf-post-meta .spf-meta{
+	float: right;
+}
+.spiffy-content .spf-post-meta .spf-meta::before{
+	left: auto;
+	right: 0;
+}
+.spiffy-content .spf-post-meta .spf-meta:first-child{
+	padding-right: 0;
+	padding-left: 10px;
+}
+.homepage-grid-classic .spf-classic-post .more-link::after,
+.homepage-grid-classic .spf-classic-post .spf-link::after,
+.homepage-grid-standard .spf-default-post .more-link::after,
+.homepage-grid-standard .spf-default-post .spf-link::after,
+.spf-default-post .more-link::after,
+.spf-default-post .spf-link::after,
+.spiffy-content .spf-column-post .more-link::after,
+.spiffy-content .spf-column-post .spf-link::after{
+	content: "\2039";
+}
+.spiffy-header-woo .spiffy-woo-cart.pull-right,
+.spiffy-header-woo .spiffy-woo-account.pull-right,
+.spiffy-header-woo .spiffy-woo-search.pull-right{
+	margin-left: 0;
+	margin-right: 15px;
+}
+
+.spiffy-header-woo .spiffy-woo-search.pull-right #spiffy-woo-search-form{
+	float: right;
+}
+.spiffy-header-woo .spiffy-woo-search.pull-right .woo-search-toggler{
+	margin-left: 0px;
+	margin-right: 5px;
+}
+.spiffy-header-woo .spiffy-woo-search.pull-right #spiffy-woo-search-form .spiffy-woo-search-input{
+	-webkit-transform: translateX(-100%);
+	-moz-transform: translateX(-100%);
+	-o-transform: translateX(-100%);
+	-ms-transform: translateX(-100%);
+	transform: translateX(-100%);
+}
+.spiffy-header-woo .spiffy-woo-search.pull-right #spiffy-woo-search-form.open .spiffy-woo-search-input{
+	-webkit-transform: translateX(0);
+	-moz-transform: translateX(0);
+	-o-transform: translateX(0);
+	-ms-transform: translateX(0);
+	transform: translateX(0);
+}
+.spiffy-header-woo .spiffy-woo-cart.pull-left,
+.spiffy-header-woo .spiffy-woo-account.pull-left,
+.spiffy-header-woo .spiffy-woo-search.pull-left{
+	margin-right: 0;
+	margin-left: 15px;
+}
+
+.spiffy-header-woo .spiffy-woo-search.pull-left #spiffy-woo-search-form{
+	float: left;
+}
+.spiffy-header-woo .spiffy-woo-search.pull-left .woo-search-toggler{
+	margin-right: 0px;
+	margin-left: 5px;
+}
+.spiffy-header-woo .spiffy-woo-search.pull-left #spiffy-woo-search-form .spiffy-woo-search-input{
+	-webkit-transform: translateX(100%);
+	-moz-transform: translateX(100%);
+	-o-transform: translateX(100%);
+	-ms-transform: translateX(100%);
+	transform: translateX(100%);
+}
+.spiffy-header-woo .spiffy-woo-search.pull-left #spiffy-woo-search-form.open .spiffy-woo-search-input{
+	-webkit-transform: translateX(0);
+	-moz-transform: translateX(0);
+	-o-transform: translateX(0);
+	-ms-transform: translateX(0);
+	transform: translateX(0);
+}
+.woocommerce #respond input#submit.loading:after,
+.woocommerce a.button.loading:after,
+.woocommerce button.button.loading:after,
+.woocommerce input.button.loading:after{
+	right: 0;
+}
+.woocommerce .woocommerce-product-rating .star-rating {
+    margin: .5em 0 0 4px;
+    float: right;
+}
+.woocommerce div.product form.cart div.quantity,
+.woocommerce .spiffy-shop-single .spiffy-product-single form.cart div.quantity{
+	float: right;
+	margin: 0 0 0 15px;
+}
+.woocommerce .spiffy-shop-single .spiffy-product-single form.cart button[type="submit"],
+.woocommerce .spiffy-shop-single .spiffy-product-single form.cart input[type="submit"]{
+	float: right;
+}

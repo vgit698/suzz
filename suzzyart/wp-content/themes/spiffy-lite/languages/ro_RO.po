@@ -1,0 +1,720 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: spiffy\n"
+"POT-Creation-Date: 2016-12-19 19:33+0200\n"
+"PO-Revision-Date: 2016-12-19 19:39+0200\n"
+"Last-Translator: \n"
+"Language-Team: Pixolette <support@pixolette.com>\n"
+"Language: ro_RO\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 1.8.11\n"
+"X-Poedit-Basepath: ..\n"
+"Plural-Forms: nplurals=3; plural=(n==1?0:(((n%100>19)||((n%100==0)&&(n!=0)))?"
+"2:1));\n"
+"X-Poedit-KeywordsList: __;_e;_n;_x;_ex;_nx;esc_attr__;esc_attr_e;esc_attr_x;"
+"esc_html__;esc_html_e;esc_html_x;_n_noop;_nx_noop;translate_nooped_plural\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#: 404.php:19
+msgid "404"
+msgstr "404"
+
+#: 404.php:20
+msgid "Page not found"
+msgstr "Pagina nu a fost găsită"
+
+#: 404.php:21
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr ""
+"Nu a fost găsit nimic aici. Utilizează funcționalitatea de căutare dupa "
+"cuvinte cheie."
+
+#: 404.php:23
+msgid "Go to homepage"
+msgstr "Du-mă pe prima pagina"
+
+#: comments.php:28
+#, php-format
+msgid "One response to %s"
+msgstr "1 comentariu la %s"
+
+#: comments.php:30
+#, php-format
+msgid "%1$s response to %2$s"
+msgstr "%1$s comentarii la %2$s"
+
+#: comments.php:53
+msgid "Comments are closed."
+msgstr "Comentariile sunt dezactivate."
+
+#: customizer/class-customizer.php:92 customizer/init.php:26
+msgid "Theme Options"
+msgstr "Opțiuni de temă"
+
+#: customizer/class-customizer.php:93 customizer/init.php:27
+msgid "Configure your theme settings"
+msgstr "Configurează tema"
+
+#: customizer/init.php:38 customizer/init.php:258
+msgid "Display options"
+msgstr "Opțiuni de afișare"
+
+#: customizer/init.php:43
+msgid "Blog layout"
+msgstr "Mod de afișare al paginii blog"
+
+#: customizer/init.php:47 customizer/init.php:267 customizer/init.php:335
+msgid "Standard(boxed)"
+msgstr "Standard(boxed)"
+
+#: customizer/init.php:48 customizer/init.php:268 customizer/init.php:336
+msgid "Sidebar on left(boxed)"
+msgstr "Bară laterală în stânga(boxed)"
+
+#: customizer/init.php:49 customizer/init.php:269 customizer/init.php:337
+msgid "Sidebar on right(boxed)"
+msgstr "Bară laterală în dreapta(boxed)"
+
+#: customizer/init.php:50 customizer/init.php:270 customizer/init.php:338
+msgid "Full width"
+msgstr "Lățime maxima"
+
+#: customizer/init.php:51 customizer/init.php:271 customizer/init.php:339
+msgid "Full width - Sidebar on left"
+msgstr "Lățime maximă cu bară laterală în stânga"
+
+#: customizer/init.php:52 customizer/init.php:272 customizer/init.php:340
+msgid "Full width - Sidebar on right"
+msgstr "Lățime maximă cu bară laterală în dreapta"
+
+#: customizer/init.php:58
+msgid "Blog display"
+msgstr "Mod de afisare pe prima pagina"
+
+#: customizer/init.php:61 customizer/init.php:132
+msgid "Standard"
+msgstr "Standard"
+
+#: customizer/init.php:62
+msgid "Classic"
+msgstr "Clasic"
+
+#: customizer/init.php:63
+msgid "Square grid"
+msgstr "Grila"
+
+#: customizer/init.php:64
+msgid "Random size cells"
+msgstr "Celule de mărime aleatorie"
+
+#: customizer/init.php:65
+msgid "2 Columns"
+msgstr "2 coloane"
+
+#: customizer/init.php:66
+msgid "3 Columns"
+msgstr "3 coloane"
+
+#: customizer/init.php:67
+msgid "4 Columns"
+msgstr "4 coloane"
+
+#: customizer/init.php:72
+msgid "Hide date"
+msgstr "Ascunde data"
+
+#: customizer/init.php:78
+msgid "Hide author"
+msgstr "Ascunde autorul"
+
+#: customizer/init.php:84
+msgid "Hide category"
+msgstr "Ascunde categorie"
+
+#: customizer/init.php:90
+msgid "Hide comments count"
+msgstr "Ascunde numarul de comentarii"
+
+#: customizer/init.php:96
+msgid "Hide tags"
+msgstr "Ascunde tagurile"
+
+#: customizer/init.php:102
+msgid "Hide featured image(on single post page)"
+msgstr "Ascunde imaginea principala(doar pe paginile singulare)"
+
+#: customizer/init.php:108
+msgid "Hide breadcrumbs"
+msgstr "Ascunde navigarea breadcrumbs"
+
+#: customizer/init.php:114
+msgid "Display navigation for pages?"
+msgstr "Afiseaza navigarea in pagini?"
+
+#: customizer/init.php:124
+msgid "Header options"
+msgstr "Opțiuni antet"
+
+#: customizer/init.php:129
+msgid "Header layout"
+msgstr "Mod de afișare al antetului"
+
+#: customizer/init.php:133
+msgid "Logo on center"
+msgstr "Logo centrat"
+
+#: customizer/init.php:139
+msgid "Sticky header"
+msgstr "Antet fix"
+
+#: customizer/init.php:145
+msgid "Header Logo"
+msgstr "Logo antet"
+
+#: customizer/init.php:154
+msgid "Footer options"
+msgstr "Opțiuni subsol pagină"
+
+#: customizer/init.php:159
+msgid "Footer layout"
+msgstr "Mod de afișare al subsolului in pagină"
+
+#: customizer/init.php:162
+msgid "No column for widgets"
+msgstr "Nicio coloană pentru widget-uri"
+
+#: customizer/init.php:163
+msgid "1 column"
+msgstr "1 coloana"
+
+#: customizer/init.php:164
+msgid "2 columns"
+msgstr "2 coloane"
+
+#: customizer/init.php:165
+msgid "3 columns"
+msgstr "3 coloane"
+
+#: customizer/init.php:166
+msgid "4 columns"
+msgstr "4 coloane"
+
+#: customizer/init.php:172
+msgid "Display scroll to top button?"
+msgstr "Afișează buton pentru derulare la antet?"
+
+#: customizer/init.php:176 customizer/init.php:220 customizer/init.php:232
+msgid "Yes"
+msgstr "Da"
+
+#: customizer/init.php:177 customizer/init.php:221 customizer/init.php:233
+msgid "No"
+msgstr "Nu"
+
+#: customizer/init.php:184
+msgid "Footer Logo"
+msgstr "Logo afișat in subsolul paginii"
+
+#: customizer/init.php:190
+msgid "Footer copyright text"
+msgstr "Text afișat in subsolul paginii"
+
+#: customizer/init.php:199
+msgid "Front page featured content"
+msgstr "Conținut promovat pe prima pagină"
+
+#: customizer/init.php:201
+msgid "Options for featured on front page"
+msgstr ""
+
+#: customizer/init.php:206 customizer/init.php:389
+msgid "Text alignment"
+msgstr "Alinierea textului"
+
+#: customizer/init.php:209 customizer/init.php:393
+msgid "Left"
+msgstr "Stânga"
+
+#: customizer/init.php:210 customizer/init.php:395
+msgid "Right"
+msgstr "Dreapta"
+
+#: customizer/init.php:216
+msgid "Display scroll down button?"
+msgstr "Afișează buton pentru derulare la subsolul paginii?"
+
+#: customizer/init.php:227
+msgid "Set AutoPlay for slideshow?"
+msgstr "AutoStart pentru slideshow?"
+
+#: customizer/init.php:228
+msgid "Only if featured pages are displayed as slider"
+msgstr "Doar dacă paginile promovate sunt afișate ca slideshow"
+
+#: customizer/init.php:239
+msgid "AutoPlay speed?"
+msgstr "Viteză AutoPlay?"
+
+#: customizer/init.php:240
+msgid ""
+"Speed in seconds. Default is set to 4 seconds. Example values: 1 -> slide "
+"will change each second. 2.3 -> slide will change each 2.3 seconds. (Only if "
+"featured pages are displayed as slider and AutoPlay is enabled)"
+msgstr ""
+"Viteza în seconde. Valoarea implicită este setată la 4 secunde. Exemplu: 1 -"
+"> slide-ul se va schimba la fiecare secunds. 2.3 -> slide-ul se va schimba "
+"la fiecare 2,3 secunde. (Valabil doar dacă paginile promovate sunt afișate "
+"in slideshow)"
+
+#: customizer/init.php:252
+msgid "WooCommerce Options"
+msgstr ""
+
+#: customizer/init.php:253
+msgid "Configure WooCommerce theme settings"
+msgstr ""
+
+#: customizer/init.php:263
+msgid "Homepage layout"
+msgstr ""
+
+#: customizer/init.php:278
+msgid "Homepage content position"
+msgstr ""
+
+#: customizer/init.php:282
+msgid "On the top"
+msgstr ""
+
+#: customizer/init.php:283
+msgid "On the bottom"
+msgstr ""
+
+#: customizer/init.php:288
+msgid "Hide featured section on homepage"
+msgstr ""
+
+#: customizer/init.php:294
+msgid "Hide categories section on homepage"
+msgstr ""
+
+#: customizer/init.php:300
+msgid "Hide recently added section on homepage"
+msgstr ""
+
+#: customizer/init.php:306
+msgid "Hide popular section on homepage"
+msgstr ""
+
+#: customizer/init.php:312
+msgid "Hide On Sale section on homepage"
+msgstr ""
+
+#: customizer/init.php:318
+msgid "Hide Best sellers section on homepage"
+msgstr ""
+
+#: customizer/init.php:324
+msgid "Hide Blog Posts section on homepage"
+msgstr ""
+
+#: customizer/init.php:331
+msgid "Product page layout"
+msgstr ""
+
+#: customizer/init.php:346
+msgid "Header menu alignment"
+msgstr ""
+
+#: customizer/init.php:350
+msgid "Right side"
+msgstr ""
+
+#: customizer/init.php:351
+msgid "Left side"
+msgstr ""
+
+#: customizer/init.php:360
+msgid "Homepage Featured content"
+msgstr ""
+
+#: customizer/init.php:365
+msgid "Title (heading)"
+msgstr ""
+
+#: customizer/init.php:371
+msgid "Title color"
+msgstr ""
+
+#: customizer/init.php:377
+msgid "Description"
+msgstr ""
+
+#: customizer/init.php:383
+msgid "Description color"
+msgstr ""
+
+#: customizer/init.php:394
+msgid "Center"
+msgstr ""
+
+#: customizer/init.php:396
+msgid "Justify"
+msgstr ""
+
+#: customizer/init.php:402
+msgid "Background image"
+msgstr ""
+
+#: customizer/init.php:408
+msgid "Youtube video as background"
+msgstr ""
+
+#: customizer/init.php:409
+msgid ""
+"You can use video as background. Just paste here YouTube link and it will be "
+"displayed on homepage. It will override background image selected above. On "
+"mobile devices image will be displayed."
+msgstr ""
+
+#: customizer/init.php:415
+msgid "Mute video?"
+msgstr ""
+
+#: customizer/init.php:421
+msgid "Button text"
+msgstr ""
+
+#: customizer/init.php:422
+msgid "Leave empty if you don't want to display a button."
+msgstr ""
+
+#: customizer/init.php:428
+msgid "Button link"
+msgstr ""
+
+#: customizer/init.php:434
+msgid "Link color"
+msgstr ""
+
+#: functions/plugin-enhancements.php:96
+#, php-format
+msgid ""
+"The %1$s is necessary to use some of this theme&rsquo;s features, including: "
+msgstr ""
+"%1$s este necesar pentru a beneficia de toate funcționalitățile temei, cum "
+"ar fi:"
+
+#: functions/plugin-enhancements.php:97
+msgid "Jetpack plugin"
+msgstr "Plugin-ul Jetpack"
+
+#: functions/plugin-enhancements.php:121
+msgid "Featured Content"
+msgstr "Conținut promovat"
+
+#: functions/plugin-enhancements.php:130
+msgid "Menus"
+msgstr "Meniuri"
+
+#: functions/plugin-enhancements.php:139
+msgid "Testimonials"
+msgstr "Testimoniale"
+
+#: functions/plugin-enhancements.php:148
+msgid "Portfolios"
+msgstr "Portofoliu"
+
+#: functions/plugin-enhancements.php:166
+msgid "no specific module needed"
+msgstr "niciun modul specific nu este necesar"
+
+#: functions/plugin-enhancements.php:167
+msgid "Custom Content Types module"
+msgstr "Modulul pentru Custom Content Types"
+
+#: functions/plugin-enhancements.php:244
+#, php-format
+msgid " Please activate %1$s. %2$s"
+msgstr "Vă rugăm să activați %1$s. %2$s"
+
+#: functions/plugin-enhancements.php:246
+msgid "Activate"
+msgstr "Activează"
+
+#: functions/plugin-enhancements.php:254
+#, php-format
+msgid " Please install %1$s. %2$s"
+msgstr "Vă rugăm să instalați %1$s. %2$s"
+
+#: functions/plugin-enhancements.php:256
+msgid "Install"
+msgstr "Instalează"
+
+#: functions/plugin-enhancements.php:281
+#, php-format
+msgid "To use %1$s, please activate the Jetpack plugin&rsquo;s %2$s."
+msgstr "Pentru a utiliza %1$s, vă rugăm să activați plugin-ul Jetpack %2$s."
+
+#: functions/plugin-enhancements.php:380
+msgid "Your request failed permission check."
+msgstr "Cererea dumneavoastră nu poate fi procesată din cauza permisiunilor."
+
+#: functions/plugin-enhancements.php:387
+msgid "Your request was processed. Enjoy the functionality!"
+msgstr "Cererea dumneavoastră a fost procesată."
+
+#: functions/theme-options.php:21 functions/theme-options.php:23
+msgid "on"
+msgstr "în"
+
+#: functions/theme-options.php:96 template-parts/content-preview-rect-x.php:39
+#: template-parts/content-preview-rect-y.php:23
+#: template-parts/content-preview-square.php:38
+#: template-parts/content-preview-standard.php:24
+msgid "Read more"
+msgstr "Citește mai mult"
+
+#: functions/theme-options.php:109
+msgid "Page breadcrumbs"
+msgstr "Navigare de tip breadcrumbs"
+
+#: functions/theme-options.php:164
+msgid "End of page breadcrumbs"
+msgstr "Sfârșit navigare de tip breadcrumbs"
+
+#: functions/theme-widgets.php:20
+msgid "Main Sidebar"
+msgstr "Bara laterală principala"
+
+#: functions/theme-widgets.php:28
+msgid "First Footer Widget Area"
+msgstr "Zona 1 pentru widget-uri în footer"
+
+#: functions/theme-widgets.php:36
+msgid "Second Footer Widget Area"
+msgstr "Zona 2 pentru widget-uri în footer"
+
+#: functions/theme-widgets.php:44
+msgid "Third Footer Widget Area"
+msgstr "Zona 3 pentru widget-uri în footer"
+
+#: functions/theme-widgets.php:52
+msgid "Fourth Footer Widget Area"
+msgstr "Zonă 4 pentru widget-uri în footer"
+
+#: functions/woocommerce.php:79
+msgid "Categories"
+msgstr ""
+
+#: functions/woocommerce.php:107
+msgid "Featured products"
+msgstr ""
+
+#: functions/woocommerce.php:133
+msgid "Recently added"
+msgstr ""
+
+#: functions/woocommerce.php:157
+msgid "Popular products"
+msgstr ""
+
+#: functions/woocommerce.php:181
+msgid "On Sale"
+msgstr ""
+
+#: functions/woocommerce.php:205
+msgid "Best Sellers"
+msgstr ""
+
+#: index.php:56 page.php:51 search.php:48 template-parts/content-single.php:70
+#: template-parts/content-single.php:144 template-parts/content-single.php:205
+#: templates/page-menu.php:128
+msgid "Previous page"
+msgstr "Pagina precedentă"
+
+#: index.php:57 page.php:52 search.php:49 template-parts/content-single.php:69
+#: template-parts/content-single.php:143 template-parts/content-single.php:204
+#: templates/page-menu.php:127
+msgid "Next page"
+msgstr "Pagina următoare"
+
+#: search.php:38
+#, php-format
+msgid "Search Results for: %s"
+msgstr "Rezultatele căutării pentru: %s"
+
+#: search.php:53
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Ne pare rău, dar nu am găsit niciun rezultat pentru cuvintele cheie "
+"introduse. Vă rugăm să incercați cu alte cuvinte cheie."
+
+#: template-parts/content-meta-author.php:16
+#: template-parts/content-meta-header.php:22
+#: template-parts/content-meta-single.php:16
+msgid "By: "
+msgstr "De:"
+
+#: template-parts/content-single.php:63 template-parts/content-single.php:137
+#: template-parts/content-single.php:198
+msgid "Post pages:"
+msgstr ""
+
+#: template-parts/content-single.php:94 template-parts/content-single.php:166
+#: template-parts/content-single.php:225
+#: template-parts/page-content-single-full.php:56
+#: template-parts/page-content-single.php:51
+msgid "Next:"
+msgstr "Următor:"
+
+#: template-parts/content-single.php:94 template-parts/content-single.php:166
+#: template-parts/content-single.php:225
+#: template-parts/page-content-single-full.php:56
+#: template-parts/page-content-single.php:51
+msgid "Next post:"
+msgstr "Postarea următoare:"
+
+#: template-parts/content-single.php:95 template-parts/content-single.php:167
+#: template-parts/content-single.php:226
+#: template-parts/page-content-single-full.php:57
+#: template-parts/page-content-single.php:52
+msgid "Previous:"
+msgstr "Precedent:"
+
+#: template-parts/content-single.php:95 template-parts/content-single.php:167
+#: template-parts/content-single.php:226
+#: template-parts/page-content-single-full.php:57
+#: template-parts/page-content-single.php:52
+msgid "Previous post:"
+msgstr "Postarea anterioară:"
+
+#: template-parts/footer-v1.php:19
+msgid "Scroll to top"
+msgstr "Scroll la antet"
+
+#: template-parts/frontpage-featured-content.php:41
+#, php-format
+msgid "Read more %s"
+msgstr "Citește mai mult %s"
+
+#: template-parts/frontpage-featured-content.php:48
+msgid "Scroll down"
+msgstr "Scroll la footer"
+
+#: template-parts/header-woocommerce.php:27
+msgid "Cart"
+msgstr "Coș"
+
+#: template-parts/header-woocommerce.php:33
+msgid "My Account"
+msgstr "Contul meu"
+
+#: template-parts/header-woocommerce.php:35
+msgid "Login / Register"
+msgstr "Intră în cont / Înregistrare"
+
+#: template-parts/header-woocommerce.php:41
+msgid "Searching for..."
+msgstr "Căutare…"
+
+#: templates/page-menu.php:121
+msgid "Pages:"
+msgstr "Pagini:"
+
+#: woocommerce/cart/cart-totals.php:27
+msgid "Cart Totals"
+msgstr "Total coș"
+
+#: woocommerce/cart/cart-totals.php:32 woocommerce/cart/cart-totals.php:33
+msgid "Subtotal"
+msgstr "Subtotal"
+
+#: woocommerce/cart/cart-totals.php:54 woocommerce/cart/cart-totals.php:55
+msgid "Shipping"
+msgstr "Livrare"
+
+#: woocommerce/cart/cart-totals.php:70
+#, php-format
+msgid "estimated for %s"
+msgstr "estimat la %s"
+
+#: woocommerce/cart/cart-totals.php:91 woocommerce/cart/cart-totals.php:92
+#: woocommerce/cart/cart.php:39 woocommerce/cart/cart.php:120
+msgid "Total"
+msgstr "Total"
+
+#: woocommerce/cart/cart.php:36 woocommerce/cart/cart.php:79
+msgid "Product"
+msgstr "Produs"
+
+#: woocommerce/cart/cart.php:37 woocommerce/cart/cart.php:97
+msgid "Price"
+msgstr "Preț"
+
+#: woocommerce/cart/cart.php:38 woocommerce/cart/cart.php:103
+msgid "Quantity"
+msgstr "Cantitate"
+
+#: woocommerce/cart/cart.php:60
+msgid "Remove this item"
+msgstr "Șterge produsul"
+
+#: woocommerce/cart/cart.php:92
+msgid "Available on backorder"
+msgstr "Disponibil în lista de așteptare"
+
+#: woocommerce/cart/cart.php:138
+msgid "Coupon:"
+msgstr "Cupon:"
+
+#: woocommerce/cart/cart.php:138
+msgid "Coupon code"
+msgstr "Cod cupon"
+
+#: woocommerce/cart/cart.php:138
+msgid "Apply Coupon"
+msgstr "Aplică cupon"
+
+#: woocommerce/cart/cart.php:144
+msgid "Update Cart"
+msgstr "Actualizare coș"
+
+#: woocommerce/cart/cross-sells.php:47
+msgid "You may be interested in&hellip;"
+msgstr "Alții au ales și &hellip;"
+
+#: woocommerce/single-product/add-to-cart/variable.php:33
+msgid "This product is currently out of stock and unavailable."
+msgstr "Acest produs nu este disponibil momentan."
+
+#: woocommerce/single-product/add-to-cart/variable.php:43
+msgid "Clear"
+msgstr "Șterge"
+
+#: woocommerce/single-product/meta.php:35
+msgid "SKU:"
+msgstr "SKU:"
+
+#: woocommerce/single-product/meta.php:35
+msgid "N/A"
+msgstr "Indisponibil"
+
+#: woocommerce/single-product/meta.php:39
+msgid "Category:"
+msgstr "Categorie:"
+
+#: woocommerce/single-product/meta.php:41
+msgid "Tag:"
+msgstr "Etichetă:"
+
+#: woocommerce/woocommerce-homepage.php:127
+msgid "Latest news"
+msgstr "Ultimele postări"
+
+#~ msgid "Select pages to be displayed as featured on front page"
+#~ msgstr "Selectează paginile care vor fi promovate pe prima pagină"
